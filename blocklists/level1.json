@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-11-29T09:56:29.177Z",
+  "updated": "2026-11-30T11:12:15.528Z",
   "description": "Level 1 blocklist: explicit/pornographic sites (merged from public blocklists)",
   "level1": {
     "video": [
@@ -29965,6 +29965,7 @@
       "hentaitoonami.com",
       "hentaitop.xyz",
       "hentaitorrents.com",
+      "hentaitracking.com",
       "hentaitruyen.pro",
       "hentaitruyenvn.net",
       "hentaitv.app",
