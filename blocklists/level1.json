@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-05T10:18:30.716Z",
+  "updated": "2026-12-06T09:59:10.527Z",
   "description": "Level 1 blocklist: explicit/pornographic sites (merged from public blocklists)",
   "level1": {
     "video": [
@@ -24708,6 +24708,7 @@
       "camaligraia.cyou",
       "camaligsnuckkreng.cyou",
       "camanaytact.cfd",
+      "camansiborane.cyou",
       "camarchive.me",
       "camaronpugger.cyou",
       "camarray.com",
