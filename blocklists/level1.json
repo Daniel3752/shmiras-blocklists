@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-24T08:24:18.486Z",
+  "updated": "2026-12-25T08:40:58.879Z",
   "description": "Level 1 blocklist: explicit/pornographic sites (merged from public blocklists)",
   "level1": {
     "video": [
@@ -24912,6 +24912,7 @@
       "camph.org",
       "camphcashk.cyou",
       "camphish.com",
+      "camphobullied.com",
       "campierpoplins.cyou",
       "campiimpie.store",
       "camping-bleu-lavande.com",
@@ -27550,7 +27551,8 @@
       "zc1.campaign-view.com.cn",
       "zonawebcams.com",
       "zonewebcams.com",
-      "zuleaandhackim.camgirlfacts.com"
+      "zuleaandhackim.camgirlfacts.com",
+      "zuybrovlkcamx.online"
     ],
     "forum": [
       "4chan.org",
@@ -28711,6 +28713,7 @@
       "cesky-sex.cz",
       "cgi.sexlist.com",
       "cgi1.sexlist.com",
+      "cgoudusexyecn.online",
       "ch.hdsex2.com",
       "charge-nl.tlsext.com",
       "cheapadultdvd.com",
