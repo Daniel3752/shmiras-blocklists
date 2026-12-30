@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-29T09:12:21.165Z",
+  "updated": "2026-12-30T09:02:40.919Z",
   "description": "Level 1 blocklist: explicit/pornographic sites (merged from public blocklists)",
   "level1": {
     "video": [
@@ -6919,6 +6919,7 @@
       "ilmaistaporno.org",
       "ilmaistapornoa.net",
       "iloveporn.xxx",
+      "ilxxxb.click",
       "im.cleanpornlinks.com",
       "im.redwap-xxx.com",
       "im1.ibsearch.xxx",
